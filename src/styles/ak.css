@@ -418,13 +418,13 @@ h1, h2, h3.display {
     text-decoration: none;
 }
 .card-image-slot {
-  width: 100% !important;
-  height: 320px !important;
-  background: #ffffff !important; /* Keep it white for a quick visual test */
-  border-bottom: var(--border-thin) !important;
-  overflow: hidden !important;
+    flex: 0 0 320px;
+    width: 100%;
+    height: 320px;
+    background: var(--bg-main);
+    border-bottom: var(--border-thin);
+    overflow: hidden;
 }
-
 
 .book-thumbnail {
     width: 100%;
@@ -433,13 +433,15 @@ h1, h2, h3.display {
     object-fit: cover;
     object-position: center;
 }
+
 .card-content-block {
     display: flex;
     flex-direction: column;
+    flex: 1;
     gap: 10px;
     padding: 18px;
-    min-height: 100%;
 }
+
 .card-tag {
     color: var(--color-accent);
     font-size: 8.8px;
