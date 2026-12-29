@@ -305,7 +305,7 @@ export default function Home() {
               <span className="eyebrow">
                 <span className="spark" /> the bibliography
               </span>
-              <h2>WORK DARN YOU!!!</h2>
+              <h2>the shelf, so far/h2>
             </div>
             <span className="zone-index">sec. 02 / books · grid expands as the shelf grows</span>
           </div>
