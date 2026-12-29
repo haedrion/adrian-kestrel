@@ -59,7 +59,7 @@ const BOOKS = [
       "a deep, resonant northern perspective that channels the spirit of traditional storytelling. through testimonies and personal reflections, a gathering of dene elders addresses the climate emergency with intricate knowledge systems and natural laws.",
     href: "https://www.penguinrandomhouse.ca/books/755796/mother-earth-is-our-elder-by-katlia-lafferty/9780771018572",
     year: "2026",
-       cover: `${import.meta.env.BASE_URL}assets/img/books/elder.jpg",
+       cover:elderCover,
     alt: "mother earth is our elder book cover",
   },
   {
@@ -305,7 +305,7 @@ export default function Home() {
               <span className="eyebrow">
                 <span className="spark" /> the bibliography
               </span>
-              <h2>the shelf, so far.</h2>
+              <h2>WORK DARN YOU!!!</h2>
             </div>
             <span className="zone-index">sec. 02 / books · grid expands as the shelf grows</span>
           </div>
