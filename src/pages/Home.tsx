@@ -16,6 +16,10 @@ import {
 } from "lucide-react";
 import SiteFooter, { SocialLinks } from "../components/SiteFooter";
 import { BUILDER_PATH } from "../lib/site";
+import elderCover from "../assets/img/books/elder.jpg";
+import weaveworldCover from "../assets/img/books/weaveworld.jpg";
+import neverwhereCover from "../assets/img/books/neverwhere.jpg";
+import invisibleInkCover from "../assets/img/books/invisible-ink.jpg";
 
 /* Adds `.in` to every `.reveal` once it scrolls into view. */
 function useReveal(deps: unknown[] = []) {
@@ -55,7 +59,7 @@ const BOOKS = [
       "a deep, resonant northern perspective that channels the spirit of traditional storytelling. through testimonies and personal reflections, a gathering of dene elders addresses the climate emergency with intricate knowledge systems and natural laws.",
     href: "https://www.penguinrandomhouse.ca/books/755796/mother-earth-is-our-elder-by-katlia-lafferty/9780771018572",
     year: "2026",
-       cover: `${import.meta.env.BASE_URL}assets/img/books/elder.jpg",
+    cover: elderCover,
     alt: "mother earth is our elder book cover",
   },
   {
@@ -65,9 +69,9 @@ const BOOKS = [
     author: "clive barker",
     blurb:
       "evocative, alluring, and truly engrossing. having re-bought this epic tale over and over through the years, i never tire of it. listening to it now on audible, finally hearing the canvas of the carpet unfurl through another's voice.",
-    href: "https://www.goodreads.com/en/book/show/52640.Weave_World",
+    href: "https://goodreads.com",
     year: "2026",
-        cover: `${import.meta.env.BASE_URL}assets/img/books/weaveworld.jpg",
+    cover: weaveworldCover,
     alt: "weaveworld by clive barker book cover",
   },
   {
@@ -77,9 +81,9 @@ const BOOKS = [
     author: "neil gaiman",
     blurb:
       "a non-stop journey through the veil. this story had me flipping pages deep into the night. magical, mesmerizing, and taut with an imagination that only gaiman at his absolute best can summon from the shadows of london below.",
-    href: "https://www.goodreads.com/en/book/show/14497.Neverwhere",
+    href: "https://goodreads.com",
     year: "2026",
-       cover: `${import.meta.env.BASE_URL}assets/img/books/neverwhere.jpg",
+    cover: neverwhereCover,
     alt: "neverwhere by neil gaiman book cover",
   },
   {
@@ -89,10 +93,9 @@ const BOOKS = [
     author: "brian mcdonald",
     blurb:
       "a masterclass on the internal scaffolding of text. mcdonald strips back the fluff to expose the simplicity that holds even the most complex narratives upright. an essential piece of architecture that remains vital to revisit.",
-    href: "https://www.goodreads.com/en/book/show/7818660-invisible-ink",
+    href: "https://goodreads.com",
     year: "2026",
-        cover: `${import.meta.env.BASE_URL}assets/img/books/invisible-ink.jpg",
-    alt: "invisible ink by brian mcdonald book cover",
+    cover: invisibleInkCover,
   },
 ];
 
