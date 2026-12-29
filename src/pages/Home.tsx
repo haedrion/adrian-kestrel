@@ -57,9 +57,9 @@ const BOOKS = [
     author: "katłı̨̀ą lafferty",
     blurb:
       "a deep, resonant northern perspective that channels the spirit of traditional storytelling. through testimonies and personal reflections, a gathering of dene elders addresses the climate emergency with intricate knowledge systems and natural laws.",
-    href: "https://www.penguinrandomhouse.ca/books/755796/mother-earth-is-our-elder-by-katlia-lafferty/9780771018572",
+    href: "https://penguinrandomhouse.ca",
     year: "2026",
-main/assets/img/books/elder.jpg",
+    cover: elderCover,
     alt: "mother earth is our elder book cover",
   },
   {
@@ -69,9 +69,9 @@ main/assets/img/books/elder.jpg",
     author: "clive barker",
     blurb:
       "evocative, alluring, and truly engrossing. having re-bought this epic tale over and over through the years, i never tire of it. listening to it now on audible, finally hearing the canvas of the carpet unfurl through another's voice.",
-    href: "https://www.goodreads.com/en/book/show/52640.Weave_World",
+    href: "https://goodreads.com",
     year: "2026",
-assets/img/books/weaveworld.jpg",
+    cover: weaveworldCover,
     alt: "weaveworld by clive barker book cover",
   },
   {
@@ -81,9 +81,9 @@ assets/img/books/weaveworld.jpg",
     author: "neil gaiman",
     blurb:
       "a non-stop journey through the veil. this story had me flipping pages deep into the night. magical, mesmerizing, and taut with an imagination that only gaiman at his absolute best can summon from the shadows of london below.",
-    href: "https://www.goodreads.com/en/book/show/14497.Neverwhere",
+    href: "https://goodreads.com",
     year: "2026",
- ../img/books/neverwhere.jpg",
+    cover: neverwhereCover,
     alt: "neverwhere by neil gaiman book cover",
   },
   {
@@ -93,9 +93,9 @@ assets/img/books/weaveworld.jpg",
     author: "brian mcdonald",
     blurb:
       "a masterclass on the internal scaffolding of text. mcdonald strips back the fluff to expose the simplicity that holds even the most complex narratives upright. an essential piece of architecture that remains vital to revisit.",
-    href: "https://www.goodreads.com/en/book/show/7818660-invisible-ink",
+    href: "https://goodreads.com",
     year: "2026",
-src/assets/img/books/invisible-ink.jpg",
+    cover: invisibleInkCover,
     alt: "invisible ink by brian mcdonald book cover",
   },
 ];
@@ -126,7 +126,6 @@ const FEED = [
     href: "#dispatches",
   },
 ];
-
 
 const PALETTE = ["#1A1C1E", "#23262B", "#E4E1D8", "#9EA4A8", "#D68A54"];
 
@@ -256,7 +255,7 @@ export default function Home() {
                 <span className="corner bl" />
                 <span className="corner br" />
                 <div className="geo-portrait" role="img" aria-label="Geometric portrait of Adrian Kestrel">
-                  <svg viewBox="0 0 200 200" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+                  <svg viewBox="0 0 200 200" fill="none" xmlns="http://w3.org" aria-hidden="true">
                     <g className="orbit">
                       <circle cx="100" cy="100" r="88" stroke="var(--border-color)" strokeWidth="1" />
                       <rect
